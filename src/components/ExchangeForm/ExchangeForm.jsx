@@ -1,7 +1,9 @@
-import { RiExchangeDollarFill } from 'react-icons/ri';
-import styles from './ExchangeForm.module.css';
 import { useDispatch } from 'react-redux';
+import { RiExchangeDollarFill } from 'react-icons/ri';
+
 import { fetchExchangeCurrency } from 'reduxState/operation';
+
+import styles from './ExchangeForm.module.css';
 
 export const ExchangeForm = () => {
   const dispatch = useDispatch();

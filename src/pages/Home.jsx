@@ -1,3 +1,5 @@
+import { useSelector } from 'react-redux';
+
 import {
   Container,
   ExchangeForm,
@@ -6,7 +8,7 @@ import {
   Loader,
   Section,
 } from 'components';
-import { useSelector } from 'react-redux';
+
 import {
   selectError,
   selectExchangeInfo,

@@ -1,9 +1,13 @@
+import { useEffect } from 'react';
+
+import { Navigate, Route, Routes } from 'react-router-dom';
+import { useDispatch } from 'react-redux';
+
 import Home from 'pages/Home';
 import Rates from 'pages/Rates';
-import { Navigate, Route, Routes } from 'react-router-dom';
+
 import { Header } from './components';
-import { useEffect } from 'react';
-import { useDispatch } from 'react-redux';
+
 import { fetchBaseCurrency } from 'reduxState/operation';
 import { setBaseCurrency } from 'reduxState/currencySlice';
 

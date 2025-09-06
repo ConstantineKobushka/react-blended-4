@@ -1,5 +1,7 @@
 import { Grid, GridItem } from 'components';
+
 import styles from './RatesList.module.css';
+
 export const RatesList = ({ rates }) => {
   return (
     <Grid>
